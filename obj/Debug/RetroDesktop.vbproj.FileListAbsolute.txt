@@ -1,0 +1,14 @@
+C:\Users\atand\source\repos\RetroDesktop\RetroDesktop\obj\Debug\RetroDesktop.vbproj.AssemblyReference.cache
+C:\Users\atand\source\repos\RetroDesktop\RetroDesktop\obj\Debug\RetroDesktop.Form1.resources
+C:\Users\atand\source\repos\RetroDesktop\RetroDesktop\obj\Debug\RetroDesktop.Resources.resources
+C:\Users\atand\source\repos\RetroDesktop\RetroDesktop\obj\Debug\RetroDesktop.RecycleBin.resources
+C:\Users\atand\source\repos\RetroDesktop\RetroDesktop\obj\Debug\RetroDesktop.Welcome.resources
+C:\Users\atand\source\repos\RetroDesktop\RetroDesktop\obj\Debug\RetroDesktop.vbproj.GenerateResource.cache
+C:\Users\atand\source\repos\RetroDesktop\RetroDesktop\obj\Debug\RetroDesktop.vbproj.CoreCompileInputs.cache
+C:\Users\atand\source\repos\RetroDesktop\RetroDesktop\bin\Debug\RetroDesktop.exe.config
+C:\Users\atand\source\repos\RetroDesktop\RetroDesktop\bin\Debug\RetroDesktop.exe
+C:\Users\atand\source\repos\RetroDesktop\RetroDesktop\bin\Debug\RetroDesktop.pdb
+C:\Users\atand\source\repos\RetroDesktop\RetroDesktop\bin\Debug\RetroDesktop.xml
+C:\Users\atand\source\repos\RetroDesktop\RetroDesktop\obj\Debug\RetroDesktop.exe
+C:\Users\atand\source\repos\RetroDesktop\RetroDesktop\obj\Debug\RetroDesktop.xml
+C:\Users\atand\source\repos\RetroDesktop\RetroDesktop\obj\Debug\RetroDesktop.pdb
